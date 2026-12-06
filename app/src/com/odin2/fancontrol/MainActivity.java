@@ -108,7 +108,9 @@ public class MainActivity extends Activity {
         tvHdmiModuleState = findViewById(R.id.tvHdmiModuleState);
         tvHdmiModuleDetail = findViewById(R.id.tvHdmiModuleDetail);
         btnHdmiModuleReinstall = findViewById(R.id.btnHdmiModuleReinstall);
-        btnHdmiModuleReinstall.setOnClickListener(v -> reinstallHdmiModule());
+        if (btnHdmiModuleReinstall != null) {
+            btnHdmiModuleReinstall.setOnClickListener(v -> reinstallHdmiModule());
+        }
 
         fanButtons.put("off", findViewById(R.id.btnModeOff));
         fanButtons.put("quiet", findViewById(R.id.btnModeQuiet));

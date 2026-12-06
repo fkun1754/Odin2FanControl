@@ -1,6 +1,6 @@
 # Odin2 掌机控制 (Odin2FanControl)
 
-> 纯AI构建项目（Gemini 4 Hydrogen + DSH）  
+> 纯AI构建项目（Gemini 4 Hydrogen + AGY）  
 > 交流 QQ 群：`869206374`
 
 面向 AYN Odin2（Android / LineageOS + KernelSU）的本地控制工具，提供风扇调速、性能模式、旁路供电（充电分离）以及内置 Micro-HDMI 修复模块的自动/手动部署管理。
@@ -25,7 +25,7 @@
 
 # Odin2FanControl (English)
 
-> Pure AI-built project (Gemini 4 Hydrogen + DSH)  
+> Pure AI-built project (Gemini 4 Hydrogen + AGY)  
 > QQ Group: `869206374`
 
 A lightweight local control utility for AYN Odin2 (Android / LineageOS + KernelSU), providing fan curve/PWM control, performance profiles, bypass charging, and built-in KernelSU Micro-HDMI fix module deployment.
