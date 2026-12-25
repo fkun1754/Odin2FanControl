@@ -1,6 +1,6 @@
 $ErrorActionPreference = "Stop"
 
-$root = "E:\Program\Agent\Odin2FanControl"
+$root = $PSScriptRoot
 $sdk = "$env:LOCALAPPDATA\Android\Sdk"
 $bt = "$sdk\build-tools\35.0.0"
 $platform = "$sdk\platforms\android-35\android.jar"
